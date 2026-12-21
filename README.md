@@ -4,7 +4,7 @@ Predicts the **Pre-D<eposition layer Temperature (PDT)** during 3D printing: the
 previous layer just before the nozzle lays new material on it, which decides how well the layers bond.
 The models use only features computed from the G-code, so a part could be checked for cold spots
 before it is printed. The measured temperatures (IR camera + encoders) come from Sean H. Sasson's NTNU
-master thesis (2026). For a plain-language walkthrough, see [`SANDRA_README.md`](SANDRA_README.md).
+master thesis (2026).
 
 ## Getting started
 
@@ -45,4 +45,4 @@ You need [uv](https://docs.astral.sh/uv/) (it installs Python ≥ 3.12 and all p
 | `gcodeOnly/plot_predictions.py` | Figures and the point-cloud viewer |
 | `gcodeOnly/predictions/` | Output of the last run: predictions, metrics, SHAP values, figures |
 | `printing_data/` | One `.bgcode` + `.3mf` per shape; one folder per recorded run in `S1/`–`S6/` |
-| `RELEVANT_PAPERS.md` | Related literature |
+
