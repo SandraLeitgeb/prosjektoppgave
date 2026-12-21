@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+.env
+predictions/
+printing_data/
+
+# Raw recordings and archives (kept on disk, not in git). The top-level
+# .bgcode programs and .3mf projects in printing_data/ are versioned inputs,
+# and so is each run's training table (merged_data_min_115.csv = the target).
+/printing_data/*/**
+!/printing_data/*/**/
+!/printing_data/*/*/merged_data_min_115.csv
+*.avi
+*.zip
+*.pdf
+
+# Large derived tables (except the model outputs in gcodeOnly/predictions/)
+*.parquet
+!/gcodeOnly/predictions/*.parquet
+*.log
+
+# Local notes (only README.md is public)
+*.md
+!/README.md
